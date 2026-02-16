@@ -1,0 +1,128 @@
+@keyframes header {
+    from{
+        transform: translateX(10vh);
+    }
+    to{
+        transform: translateX(-5vh);
+    }
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+header{
+    background-image: url(images/result.png) ;
+    background-size: 100%;
+    height: 118vh;
+}
+.header_ul_li_img-svg{
+    width: 3vw;
+    height: 4vh;
+}
+.header_ul_li_img-svg_1{
+    width: 2vw;
+    height: 3vh;
+}
+.header_ul_li_img-svg_1_p{
+    font-size: 3vh;
+}
+.header_ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+.header_ul_li{
+    padding: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header_ul_li_2{
+    padding: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header_ul_li_2:hover{
+    padding: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline;
+}
+.header_ul_li_1{
+    display: flex;
+    padding: 2vh;
+}
+.header_ul_li_div{
+    display: flex;
+}
+.header_div_2_alfa{
+    margin-top: 5vh;
+    display: flex;
+    flex-direction: column;
+    padding-left: 1vw;
+}
+.header_div_2_input_btn{
+    margin-top: 5vh;
+    width: 8vw;
+    height: 4vh;
+    border-radius: 20px;
+    border: none ;
+    background-color: rgb(110, 202, 17);
+    animation-name: header ;
+    animation-duration: 4s;
+    animation-direction:alternate ;
+    animation-iteration-count: infinite;
+}
+.header_div_2_p{
+    font-size: 5vw;
+}
+.header_div_2_p_2{
+    font-size: 1.5vw;
+}
+.main_div_3_p{
+    font-size: 6vh;
+}
+.main_div_3_p_2{
+    font-size: 3vh;
+}
+.main_div_3_2{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 3vh;
+}
+.main_div_3_4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 6vh;
+}
+.main_div_3_3_p{
+    padding-left: 4vh;
+    padding-top: 4vh;
+    font-size: 4vh;
+    color: #000;
+}
+.main_div_3_4_p{
+    padding-left: 4vh;
+    padding-top: 4vh;
+    font-size: 4vh;
+    color: #ffffff;
+}
+.main_div_3_3{
+    background-color: rgba(158, 158, 146, 0.556);
+    border-radius: 5vw;
+    width: 22vw;
+}
+.main_div_3_5{
+    background-color: rgba(34, 68, 119, 0.611);
+    border-radius: 5vw;
+    width: 22vw;
+    color: #ffffff;
+}
+.main_div_3_4_p_2{
+    padding-left: 1vw ;
+}
